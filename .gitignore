@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data (không commit dữ liệu lớn, chỉ giữ script tải)
+data/*
+!data/*.py
+!data/.gitkeep
+
+# Large model files
+*.pkl
+*.h5
+*.pt
+*.pth
+*.onnx
+*.dat
+*.joblib
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/

@@ -1,0 +1,10 @@
+dlib-bin
+face-recognition-models
+opencv-python
+numpy
+scikit-learn
+matplotlib
+pandas
+kagglehub
+setuptools<81
+# Cài thêm: pip install --no-deps face_recognition
